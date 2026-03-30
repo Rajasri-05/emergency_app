@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Smart Emergency Hub",
+  "description": "A modern platform for reporting home emergencies and connecting with local service providers quickly.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
